@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio — Trabajos Seleccionados</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Smooth subtle hover transitions and modal animation */
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    .project-card {
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-6px);
+    }
+    .modal-backdrop {
+      transition: opacity 0.22s ease;
+    }
+    .modal-panel {
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased min-h-screen flex flex-col justify-center">
+
+  <!-- Main Portfolio Section -->
+  <main class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+
+    <!-- Minimal Header -->
+    <header class="text-center max-w-2xl mx-auto mb-10 sm:mb-14">
+      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold tracking-wide uppercase bg-indigo-50 text-indigo-700 border border-indigo-100 mb-4">
+        <span class="w-1.5 h-1.5 rounded-full bg-indigo-600"></span>
+        Portafolio
+      </span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">
+        Trabajos seleccionados
+      </h1>
+      <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
+        Tres proyectos de ejemplo creados para negocios reales: diseño web adaptable a celular, identidad visual y textos orientados a vender.
+      </p>
+    </header>
+
+    <!-- 3-Column Portfolio Grid -->
+    <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8" aria-label="Proyectos realizados">
+
+      <!-- =========================================================
+           PROYECTO 1: Clínica Dental Sonrisa Clara
+      ========================================================== -->
+      <article class="project-card bg-white rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl overflow-hidden flex flex-col">
+        <!-- Mini Visual Mockup Preview -->
+        <div class="p-3 bg-slate-100/80 border-b border-slate-200/70">
+          <div class="rounded-xl overflow-hidden bg-gradient-to-br from-sky-50 via-white to-cyan-50 border border-sky-100 shadow-inner">
+            <!-- Fake browser bar -->
+            <div class="flex items-center justify-between px-3 py-1.5 bg-white/90 border-b border-sky-100">
+              <div class="flex items-center gap-1">
+                <span class="w-2 h-2 rounded-full bg-rose-400"></span>
+                <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              </div>
+              <span class="text-[10px] font-medium text-slate-400 tracking-tight">sonrisaclara.com</span>
+              <span class="w-6"></span>
+            </div>
+            <!-- Mini Dental Hero -->
+            <div class="p-4 flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-1.5">
+                  <div class="w-5 h-5 rounded-md bg-sky-600 text-white flex items-center justify-center shadow-sm">
+                    <!-- Simple Tooth SVG Logo -->
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 2C9.5 2 7.5 3.6 7.1 5.9 6.6 5.8 6.1 5.8 5.6 5.9 3.6 6.4 2.5 8.5 3 10.6c.4 1.8 1.4 3.5 1.9 6 .4 1.8 1.2 4.9 2.9 4.9 1.3 0 1.7-2.2 2.2-4.2.2-.8.9-1.3 2-1.3s1.8.5 2 1.3c.5 2 .9 4.2 2.2 4.2 1.7 0 2.5-3.1 2.9-4.9.5-2.5 1.5-4.2 1.9-6 .5-2.1-.6-4.2-2.6-4.7-.5-.1-1-.1-1.5 0C16.5 3.6 14.5 2 12 2z"/>
+                    </svg>
+                  </div>
+                  <span class="text-[11px] font-bold text-slate-800 tracking-tight">Sonrisa Clara</span>
+                </div>
+                <span class="text-[9px] font-semibold text-sky-700 bg-sky-100 px-2 py-0.5 rounded-full">Citas hoy</span>
+              </div>
+
+              <div class="py-1">
+                <p class="text-sm font-extrabold text-slate-900 leading-tight">
+                  Tu mejor sonrisa<br /><span class="text-sky-600">sin esperas</span>
+                </p>
+                <p class="text-[10px] text-slate-500 mt-1 leading-snug">
+                  Limpieza, ortodoncia y blanqueamiento con atención personalizada.
+                </p>
+              </div>
+
+              <!-- Fake WhatsApp Button -->
+              <div class="flex items-center justify-between pt-1">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-500 text-white text-[10px] font-semibold shadow-sm">
+                  <svg class="w-3 h-3" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.07c-.24.68-1.41 1.31-1.95 1.39-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2.01.89 2.15.07.15.12.32.02.51-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.58.17.29.75 1.24 1.61 2 1.11.99 2.04 1.3 2.33 1.44.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/>
+                  </svg>
+                  Agendar por WhatsApp
+                </span>
+                <span class="text-[9px] text-slate-400 font-medium">★ 4.9 (120)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card Body -->
+        <div class="p-5 sm:p-6 flex flex-col flex-1">
+          <!-- Category Tags -->
+          <div class="flex flex-wrap gap-1.5 mb-3">
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-sky-50 text-sky-700 border border-sky-100">Diseño Web</span>
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 text-slate-700">Logo</span>
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 text-slate-700">Copywriting</span>
+          </div>
+
+          <h2 class="text-lg font-bold text-slate-900">Clínica Dental Sonrisa Clara</h2>
+
+          <div class="mt-3 space-y-2 text-sm text-slate-600 flex-1">
+            <p><strong class="text-slate-800 font-semibold">El problema:</strong> Dependían solo de llamadas y perdían pacientes por no mostrar servicios ni ubicación clara.</p>
+            <p><strong class="text-slate-800 font-semibold">La solución:</strong> Identidad visual limpia, textos claros y landing page rápida con botón directo a WhatsApp.</p>
+          </div>
+
+          <button
+            type="button"
+            onclick="openModal('dental')"
+            class="mt-5 w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-slate-900 text-white hover:bg-sky-600 transition-colors cursor-pointer"
+          >
+            Ver muestra
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </button>
+        </div>
+      </article>
+
+      <!-- =========================================================
+           PROYECTO 2: Norte Streetwear
+      ========================================================== -->
+      <article class="project-card bg-white rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl overflow-hidden flex flex-col">
+        <!-- Mini Visual Mockup Preview -->
+        <div class="p-3 bg-slate-100/80 border-b border-slate-200/70">
+          <div class="rounded-xl overflow-hidden bg-zinc-950 border border-zinc-800 shadow-inner text-white">
+            <!-- Fake browser bar -->
+            <div class="flex items-center justify-between px-3 py-1.5 bg-zinc-900 border-b border-zinc-800">
+              <div class="flex items-center gap-1">
+                <span class="w-2 h-2 rounded-full bg-zinc-600"></span>
+                <span class="w-2 h-2 rounded-full bg-zinc-600"></span>
+                <span class="w-2 h-2 rounded-full bg-zinc-600"></span>
+              </div>
+              <span class="text-[10px] font-medium text-zinc-400 tracking-tight">nortestreet.shop</span>
+              <span class="w-6"></span>
+            </div>
+            <!-- Mini Streetwear Grid -->
+            <div class="p-4 flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-extrabold tracking-widest uppercase">NORTE<span class="text-lime-400">.</span></span>
+                <span class="text-[9px] font-bold uppercase tracking-wider bg-lime-400 text-zinc-950 px-2 py-0.5 rounded-sm">Drop 04</span>
+              </div>
+
+              <!-- 3 Mini Product Tiles -->
+              <div class="grid grid-cols-3 gap-2">
+                <div class="bg-zinc-900 border border-zinc-800 rounded-lg p-2 flex flex-col gap-1.5">
+                  <div class="h-10 rounded bg-gradient-to-br from-zinc-700 to-zinc-800 flex items-center justify-center text-[9px] font-bold tracking-widest text-zinc-300">
+                    HOODIE
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span class="text-[9px] text-zinc-300 truncate">Boxy Black</span>
+                    <span class="text-[9px] font-bold text-lime-400">$42</span>
+                  </div>
+                </div>
+                <div class="bg-zinc-900 border border-zinc-800 rounded-lg p-2 flex flex-col gap-1.5">
+                  <div class="h-10 rounded bg-gradient-to-br from-stone-600 to-zinc-800 flex items-center justify-center text-[9px] font-bold tracking-widest text-stone-200">
+                    TEE
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span class="text-[9px] text-zinc-300 truncate">Heavy Wt.</span>
+                    <span class="text-[9px] font-bold text-lime-400">$24</span>
+                  </div>
+                </div>
+                <div class="bg-zinc-900 border border-zinc-800 rounded-lg p-2 flex flex-col gap-1.5">
+                  <div class="h-10 rounded bg-gradient-to-br from-zinc-600 to-neutral-900 flex items-center justify-center text-[9px] font-bold tracking-widest text-zinc-200">
+                    CAP
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span class="text-[9px] text-zinc-300 truncate">Urban 01</span>
+                    <span class="text-[9px] font-bold text-lime-400">$18</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Badge -->
+              <div class="flex items-center justify-between pt-0.5">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-zinc-900 border border-lime-400/40 text-lime-400 text-[10px] font-semibold">
+                  <span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span>
+                  Pedir por WhatsApp
+                </span>
+                <span class="text-[9px] text-zinc-400">Envíos nacionales</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card Body -->
+        <div class="p-5 sm:p-6 flex flex-col flex-1">
+          <!-- Category Tags -->
+          <div class="flex flex-wrap gap-1.5 mb-3">
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-zinc-900 text-lime-300">Catálogo Web</span>
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 text-slate-700">Identidad Visual</span>
+          </div>
+
+          <h2 class="text-lg font-bold text-slate-900">Norte Streetwear</h2>
+
+          <div class="mt-3 space-y-2 text-sm text-slate-600 flex-1">
+            <p><strong class="text-slate-800 font-semibold">El problema:</strong> Vendían solo por DM y perdían clientes por falta de precios y tallas organizadas.</p>
+            <p><strong class="text-slate-800 font-semibold">La solución:</strong> Catálogo urbano con logo renovado, precios visibles y pedidos en un clic por WhatsApp.</p>
+          </div>
+
+          <button
+            type="button"
+            onclick="openModal('streetwear')"
+            class="mt-5 w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-slate-900 text-white hover:bg-zinc-700 transition-colors cursor-pointer"
+          >
+            Ver muestra
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </button>
+        </div>
+      </article>
+
+      <!-- =========================================================
+           PROYECTO 3: Café Origen
+      ========================================================== -->
+      <article class="project-card bg-white rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl overflow-hidden flex flex-col">
+        <!-- Mini Visual Mockup Preview -->
+        <div class="p-3 bg-slate-100/80 border-b border-slate-200/70">
+          <div class="rounded-xl overflow-hidden bg-[#FAF6F1] border border-amber-200/70 shadow-inner text-stone-800">
+            <!-- Fake browser bar -->
+            <div class="flex items-center justify-between px-3 py-1.5 bg-white/80 border-b border-amber-100">
+              <div class="flex items-center gap-1">
+                <span class="w-2 h-2 rounded-full bg-amber-300"></span>
+                <span class="w-2 h-2 rounded-full bg-stone-300"></span>
+                <span class="w-2 h-2 rounded-full bg-stone-300"></span>
+              </div>
+              <span class="text-[10px] font-medium text-stone-400 tracking-tight">cafeorigen.menu</span>
+              <span class="w-6"></span>
+            </div>
+            <!-- Mini Coffee Layout -->
+            <div class="p-4 flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold tracking-wide text-stone-900">CAFÉ <span class="text-amber-800">ORIGEN</span></span>
+                <!-- Language Toggle Badge -->
+                <span class="inline-flex items-center rounded-full border border-stone-300 bg-white px-2 py-0.5 text-[9px] font-bold tracking-wider">
+                  <span class="text-amber-800">ES</span>
+                  <span class="mx-1 text-stone-300">|</span>
+                  <span class="text-stone-400">EN</span>
+                </span>
+              </div>
+
+              <div>
+                <p class="text-[10px] uppercase tracking-widest text-amber-800 font-semibold">Menú Digital</p>
+                <div class="mt-1.5 space-y-1.5 text-[10px]">
+                  <div class="flex items-center justify-between border-b border-dashed border-stone-300 pb-1">
+                    <span class="font-medium text-stone-800">Espresso Doble</span>
+                    <span class="font-bold text-stone-900">$2.50</span>
+                  </div>
+                  <div class="flex items-center justify-between border-b border-dashed border-stone-300 pb-1">
+                    <span class="font-medium text-stone-800">Latte de Especialidad</span>
+                    <span class="font-bold text-stone-900">$3.75</span>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span class="font-medium text-stone-800">V60 Filtrado</span>
+                    <span class="font-bold text-stone-900">$4.25</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between pt-0.5">
+                <span class="text-[9px] font-medium text-stone-500">QR listo para mesas</span>
+                <span class="text-[9px] font-semibold text-amber-900 bg-amber-100 px-2 py-0.5 rounded-full">Bilingüe</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card Body -->
+        <div class="p-5 sm:p-6 flex flex-col flex-1">
+          <!-- Category Tags -->
+          <div class="flex flex-wrap gap-1.5 mb-3">
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-amber-50 text-amber-800 border border-amber-200/70">Web Bilingüe</span>
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 text-slate-700">Traducción</span>
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 text-slate-700">Menú Digital</span>
+          </div>
+
+          <h2 class="text-lg font-bold text-slate-900">Café Origen</h2>
+
+          <div class="mt-3 space-y-2 text-sm text-slate-600 flex-1">
+            <p><strong class="text-slate-800 font-semibold">El problema:</strong> Recibían turistas extranjeros y no contaban con un menú digital claro en inglés.</p>
+            <p><strong class="text-slate-800 font-semibold">La solución:</strong> Página minimalista con selector ES | EN y menú optimizado para escanear desde el celular.</p>
+          </div>
+
+          <button
+            type="button"
+            onclick="openModal('cafe')"
+            class="mt-5 w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-slate-900 text-white hover:bg-amber-800 transition-colors cursor-pointer"
+          >
+            Ver muestra
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </button>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Minimal Footer Note -->
+    <footer class="mt-12 text-center">
+      <p class="text-xs text-slate-400">
+        Proyectos demostrativos de diseño web, identidad visual, redacción y traducción.
+      </p>
+    </footer>
+
+  </main>
+
+  <!-- =========================================================
+       INTERACTIVE DETAIL MODAL
+  ========================================================== -->
+  <div
+    id="projectModal"
+    class="modal-backdrop fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    onclick="handleBackdropClick(event)"
+  >
+    <div id="modalPanel" class="modal-panel bg-white rounded-2xl shadow-2xl border border-slate-200 w-full max-w-2xl overflow-hidden opacity-0 scale-95">
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between px-6 py-4 border-b border-slate-100">
+        <div>
+          <span id="modalTags" class="text-[11px] font-semibold uppercase tracking-wider text-indigo-600"></span>
+          <h3 id="modalTitle" class="text-xl font-bold text-slate-900 mt-0.5"></h3>
+        </div>
+        <button
+          type="button"
+          onclick="closeModal()"
+          aria-label="Cerrar vista previa"
+          class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors cursor-pointer"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Modal Dynamic Preview Body -->
+      <div class="p-6 space-y-5 max-h-[75vh] overflow-y-auto">
+        <div id="modalPreview" class="rounded-xl overflow-hidden border border-slate-200 shadow-sm"></div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-slate-50 p-4 rounded-xl border border-slate-100 text-sm">
+          <div>
+            <p class="font-semibold text-slate-800 mb-1">El problema</p>
+            <p id="modalProblem" class="text-slate-600 leading-relaxed"></p>
+          </div>
+          <div>
+            <p class="font-semibold text-slate-800 mb-1">La solución</p>
+            <p id="modalSolution" class="text-slate-600 leading-relaxed"></p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+          <p id="modalDeliverables" class="text-xs text-slate-500 font-medium"></p>
+          <button
+            type="button"
+            onclick="closeModal()"
+            class="px-5 py-2 rounded-xl text-sm font-semibold bg-slate-900 text-white hover:bg-slate-700 transition-colors cursor-pointer"
+          >
+            Cerrar muestra
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT: Modal Interaction & Interactive Café Toggle
+  ========================================================== -->
+  <script>
+    const projectData = {
+      dental: {
+        tags: 'Diseño Web · Logo · Copywriting',
+        title: 'Clínica Dental Sonrisa Clara',
+        problem: 'Dependían solo de llamadas y perdían pacientes por no mostrar sus servicios, horarios ni ubicación de forma clara.',
+        solution: 'Se diseñó una identidad visual limpia, textos enfocados en confianza y una landing page rápida con botón directo a WhatsApp.',
+        deliverables: 'Entregables: Landing page responsive + Logo SVG + Copy de ventas',
+        previewHTML: `
+          <div class="bg-gradient-to-br from-sky-50 via-white to-cyan-50 p-6 sm:p-8 text-slate-900">
+            <div class="flex items-center justify-between mb-6">
+              <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-lg bg-sky-600 text-white flex items-center justify-center font-bold shadow">SC</div>
+                <div>
+                  <p class="text-sm font-extrabold leading-none">Sonrisa Clara</p>
+                  <p class="text-[11px] text-slate-500">Clínica Odontológica</p>
+                </div>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-sky-100 text-sky-800 text-xs font-semibold">Lun – Sáb · 8:00 – 18:00</span>
+            </div>
+            <h4 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight">
+              Tu mejor sonrisa <span class="text-sky-600">sin esperas</span>
+            </h4>
+            <p class="mt-2 text-sm text-slate-600 max-w-md">
+              Odontología general, limpieza ultrasónica, ortodoncia y blanqueamiento con atención cálida y transparente.
+            </p>
+            <div class="mt-5 grid grid-cols-3 gap-3 text-center">
+              <div class="bg-white rounded-xl p-3 border border-sky-100 shadow-sm">
+                <p class="text-xs font-bold text-slate-800">Limpieza</p>
+                <p class="text-[11px] text-sky-600 font-semibold mt-0.5">Desde $25</p>
+              </div>
+              <div class="bg-white rounded-xl p-3 border border-sky-100 shadow-sm">
+                <p class="text-xs font-bold text-slate-800">Ortodoncia</p>
+                <p class="text-[11px] text-sky-600 font-semibold mt-0.5">Evaluación gratis</p>
+              </div>
+              <div class="bg-white rounded-xl p-3 border border-sky-100 shadow-sm">
+                <p class="text-xs font-bold text-slate-800">Blanqueamiento</p>
+                <p class="text-[11px] text-sky-600 font-semibold mt-0.5">Resultados en 1 cita</p>
+              </div>
+            </div>
+            <div class="mt-6 flex flex-wrap items-center gap-3">
+              <span class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-500 text-white text-sm font-semibold shadow-md">
+                Agendar cita por WhatsApp
+              </span>
+              <span class="text-xs text-slate-500">★ 4.9/5 basado en 120 reseñas</span>
+            </div>
+          </div>
+        `
+      },
+      streetwear: {
+        tags: 'Catálogo Web · Identidad Visual',
+        title: 'Norte Streetwear',
+        problem: 'Vendían exclusivamente por mensajes directos en Instagram y perdían ventas por falta de precios y tallas organizadas.',
+        solution: 'Se construyó un catálogo web urbano con identidad visual audaz, descripciones cortas y botón de pedido directo por WhatsApp.',
+        deliverables: 'Entregables: Catálogo de 6 productos + Logo urbano + Guía de políticas',
+        previewHTML: `
+          <div class="bg-zinc-950 p-6 sm:p-8 text-white">
+            <div class="flex items-center justify-between mb-5">
+              <span class="text-lg font-extrabold tracking-widest uppercase">NORTE<span class="text-lime-400">.</span></span>
+              <span class="px-2.5 py-1 rounded bg-lime-400 text-zinc-950 text-[11px] font-bold uppercase tracking-wider">Nueva Colección · Drop 04</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+              <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-3 flex flex-col gap-2">
+                <div class="h-20 rounded-lg bg-gradient-to-br from-zinc-700 to-zinc-800 flex items-center justify-center text-xs font-extrabold tracking-widest text-zinc-200">HOODIE</div>
+                <div>
+                  <p class="text-xs font-semibold text-white">Boxy Hoodie Negro</p>
+                  <div class="flex items-center justify-between mt-1">
+                    <span class="text-[11px] text-zinc-400">S · M · L</span>
+                    <span class="text-xs font-bold text-lime-400">$42</span>
+                  </div>
+                </div>
+              </div>
+              <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-3 flex flex-col gap-2">
+                <div class="h-20 rounded-lg bg-gradient-to-br from-stone-600 to-zinc-800 flex items-center justify-center text-xs font-extrabold tracking-widest text-stone-100">TEE</div>
+                <div>
+                  <p class="text-xs font-semibold text-white">Heavyweight Tee</p>
+                  <div class="flex items-center justify-between mt-1">
+                    <span class="text-[11px] text-zinc-400">S · M · XL</span>
+                    <span class="text-xs font-bold text-lime-400">$24</span>
+                  </div>
+                </div>
+              </div>
+              <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-3 flex flex-col gap-2 col-span-2 sm:col-span-1">
+                <div class="h-20 rounded-lg bg-gradient-to-br from-zinc-600 to-neutral-900 flex items-center justify-center text-xs font-extrabold tracking-widest text-zinc-200">CAP</div>
+                <div>
+                  <p class="text-xs font-semibold text-white">Gorra Urban 01</p>
+                  <div class="flex items-center justify-between mt-1">
+                    <span class="text-[11px] text-zinc-400">Ajustable</span>
+                    <span class="text-xs font-bold text-lime-400">$18</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-5 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-zinc-800">
+              <span class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-lime-400 text-zinc-950 text-xs font-bold">
+                Pedir por WhatsApp
+              </span>
+              <span class="text-xs text-zinc-400">Envíos en 24–48h · Cambios sin costo</span>
+            </div>
+          </div>
+        `
+      },
+      cafe: {
+        tags: 'Web Bilingüe (ES | EN) · Traducción · Menú Digital',
+        title: 'Café Origen',
+        problem: 'Recibían turistas extranjeros frecuentemente y no contaban con un menú digital claro ni traducción al inglés.',
+        solution: 'Se diseñó una página minimalista con selector interactivo ES | EN y un menú optimizado para escanear mediante código QR.',
+        deliverables: 'Entregables: Menú digital QR + Traducción ES/EN + Diseño minimalista',
+        previewHTML: `
+          <div class="bg-[#FAF6F1] p-6 sm:p-8 text-stone-800">
+            <div class="flex items-center justify-between mb-5">
+              <div>
+                <p class="text-base font-extrabold tracking-wide text-stone-900">CAFÉ <span class="text-amber-800">ORIGEN</span></p>
+                <p id="cafeSubtitle" class="text-[11px] text-stone-500">Café de especialidad · Tostado local</p>
+              </div>
+              <div class="inline-flex items-center rounded-full border border-stone-300 bg-white p-0.5 text-xs font-bold">
+                <button type="button" id="btnES" onclick="setCafeLang('es')" class="px-3 py-1 rounded-full bg-amber-800 text-white cursor-pointer transition-colors">ES</button>
+                <button type="button" id="btnEN" onclick="setCafeLang('en')" class="px-3 py-1 rounded-full text-stone-500 hover:text-stone-900 cursor-pointer transition-colors">EN</button>
+              </div>
+            </div>
+            <p id="cafeMenuHeading" class="text-xs uppercase tracking-widest text-amber-800 font-bold mb-3">Menú Digital</p>
+            <div id="cafeMenuItems" class="space-y-2.5 text-sm">
+              <div class="flex items-center justify-between border-b border-dashed border-stone-300 pb-2">
+                <div>
+                  <p class="font-semibold text-stone-900">Espresso Doble</p>
+                  <p class="text-xs text-stone-500">Notas de chocolate oscuro y avellana</p>
+                </div>
+                <span class="font-bold text-stone-900">$2.50</span>
+              </div>
+              <div class="flex items-center justify-between border-b border-dashed border-stone-300 pb-2">
+                <div>
+                  <p class="font-semibold text-stone-900">Latte de Especialidad</p>
+                  <p class="text-xs text-stone-500">Leche vaporizada cremosa y espresso</p>
+                </div>
+                <span class="font-bold text-stone-900">$3.75</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <div>
+                  <p class="font-semibold text-stone-900">V60 Filtrado</p>
+                  <p class="text-xs text-stone-500">Extracción manual de origen único</p>
+                </div>
+                <span class="font-bold text-stone-900">$4.25</span>
+              </div>
+            </div>
+            <p id="cafeHint" class="mt-5 text-[11px] text-stone-400">
+              Prueba el botón ES | EN arriba para ver la traducción en tiempo real.
+            </p>
+          </div>
+        `
+      }
+    };
+
+    const modal = document.getElementById('projectModal');
+    const modalPanel = document.getElementById('modalPanel');
+
+    function openModal(key) {
+      const data = projectData[key];
+      if (!data) return;
+
+      document.getElementById('modalTags').textContent = data.tags;
+      document.getElementById('modalTitle').textContent = data.title;
+      document.getElementById('modalProblem').textContent = data.problem;
+      document.getElementById('modalSolution').textContent = data.solution;
+      document.getElementById('modalDeliverables').textContent = data.deliverables;
+      document.getElementById('modalPreview').innerHTML = data.previewHTML;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+
+      // Trigger smooth enter transition
+      requestAnimationFrame(() => {
+        modalPanel.classList.remove('opacity-0', 'scale-95');
+        modalPanel.classList.add('opacity-100', 'scale-100');
+      });
+
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      modalPanel.classList.remove('opacity-100', 'scale-100');
+      modalPanel.classList.add('opacity-0', 'scale-95');
+
+      setTimeout(() => {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }, 180);
+    }
+
+    function handleBackdropClick(event) {
+      if (event.target === modal) {
+        closeModal();
+      }
+    }
+
+    // Close modal with Escape key
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !modal.classList.contains('hidden')) {
+        closeModal();
+      }
+    });
+
+    // Interactive language switcher inside Café Origen modal preview
+    function setCafeLang(lang) {
+      const btnES = document.getElementById('btnES');
+      const btnEN = document.getElementById('btnEN');
+      const subtitle = document.getElementById('cafeSubtitle');
+      const heading = document.getElementById('cafeMenuHeading');
+      const items = document.getElementById('cafeMenuItems');
+      const hint = document.getElementById('cafeHint');
+
+      if (!btnES || !btnEN) return;
+
+      if (lang === 'en') {
+        btnEN.className = 'px-3 py-1 rounded-full bg-amber-800 text-white cursor-pointer transition-colors';
+        btnES.className = 'px-3 py-1 rounded-full text-stone-500 hover:text-stone-900 cursor-pointer transition-colors';
+        subtitle.textContent = 'Specialty coffee · Locally roasted';
+        heading.textContent = 'Digital Menu';
+        items.innerHTML = `
+          <div class="flex items-center justify-between border-b border-dashed border-stone-300 pb-2">
+            <div>
+              <p class="font-semibold text-stone-900">Double Espresso</p>
+              <p class="text-xs text-stone-500">Dark chocolate and hazelnut notes</p>
+            </div>
+            <span class="font-bold text-stone-900">$2.50</span>
+          </div>
+          <div class="flex items-center justify-between border-b border-dashed border-stone-300 pb-2">
+            <div>
+              <p class="font-semibold text-stone-900">Specialty Latte</p>
+              <p class="text-xs text-stone-500">Silky steamed milk & espresso shot</p>
+            </div>
+            <span class="font-bold text-stone-900">$3.75</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="font-semibold text-stone-900">V60 Pour-Over</p>
+              <p class="text-xs text-stone-500">Hand-brewed single origin coffee</p>
+            </div>
+            <span class="font-bold text-stone-900">$4.25</span>
+          </div>
+        `;
+        hint.textContent = 'Switch back to ES using the toggle above.';
+      } else {
+        btnES.className = 'px-3 py-1 rounded-full bg-amber-800 text-white cursor-pointer transition-colors';
+        btnEN.className = 'px-3 py-1 rounded-full text-stone-500 hover:text-stone-900 cursor-pointer transition-colors';
+        subtitle.textContent = 'Café de especialidad · Tostado local';
+        heading.textContent = 'Menú Digital';
+        items.innerHTML = `
+          <div class="flex items-center justify-between border-b border-dashed border-stone-300 pb-2">
+            <div>
+              <p class="font-semibold text-stone-900">Espresso Doble</p>
+              <p class="text-xs text-stone-500">Notas de chocolate oscuro y avellana</p>
+            </div>
+            <span class="font-bold text-stone-900">$2.50</span>
+          </div>
+          <div class="flex items-center justify-between border-b border-dashed border-stone-300 pb-2">
+            <div>
+              <p class="font-semibold text-stone-900">Latte de Especialidad</p>
+              <p class="text-xs text-stone-500">Leche vaporizada cremosa y espresso</p>
+            </div>
+            <span class="font-bold text-stone-900">$3.75</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="font-semibold text-stone-900">V60 Filtrado</p>
+              <p class="text-xs text-stone-500">Extracción manual de origen único</p>
+            </div>
+            <span class="font-bold text-stone-900">$4.25</span>
+          </div>
+        `;
+        hint.textContent = 'Prueba el botón ES | EN arriba para ver la traducción en tiempo real.';
+      }
+    }
+  </script>
+</body>
+</html>
